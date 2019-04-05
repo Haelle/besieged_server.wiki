@@ -1,4 +1,28 @@
 # MVP
+Se concentrer uniquement sur la fin du jeu. Construction collaborative d'un siège face au château ennemi.
+
+Sans tout le passif de la partie ça semble moins intéressant tout d'un coup. Ça ne doit pas être un jeu en soit, sinon ça sera trop compliqué
+
+## Mode normal voulu
+La partie est gagnée quand : Le château de la bête est détruit
+
+La partie est perdue quand : tous les joueurs sont morts, incapacités ou ont abandonné.
+
+- avoir une réserve de matériaux initiale (car on ne peut plus rien récolter dans le monde)
+- pouvoir attaquer seul ou à plusieurs le château de la bête pour ralentir les assauts ennemis
+- pouvoir construire, réparer et actionner des armes de sièges pour détruire le château
+
+### Mort, incapacité et abandon
+#### Mort
+La mort doit arriver quelques fois et a un coût énorme. Mais il ne faut pas que le joueur ne puissent plus rien faire pendant ce temps là ; genre 5-10min ?
+
+#### Incapacité
+Par contre on peut dire qu'un joueur est incapacité quand il a par exemple moins de 20-25% de ses points de vie, dans ce cas là il ne peut participer aux donjons et ne peut actionner d'armes de sièges. Les autres actions restent cependant possible avec un malus ?
+
+#### Abandon
+Comme l'échec de la partie peut être difficile à atteindre ; le joueurs peuvent décider d'abandonner quand ils pensent ne plus avoir aucune chance de gagner.
+
+On peut aussi mettre d'autres déclencheur d'échec de la partie pour palier aux joueurs déconnectés et aux morts lentes. Idées ?
 
 # Versions suivantes
 ## Ajout de classes/spécialités
