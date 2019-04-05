@@ -1,2 +1,2 @@
 - [MVP](mvp)
-- [Idées en vrac](idee-en-vrac)
+- [Idées en vrac](Idées-en-vrac)
