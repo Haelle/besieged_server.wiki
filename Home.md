@@ -1,2 +1,2 @@
-- [MVP](mvp)
+- [MVP](Produit-minimum-viable)
 - [Idées en vrac](Idées-en-vrac)
