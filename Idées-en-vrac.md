@@ -28,3 +28,12 @@ Avantages :
 Inconvénients : 
 - déplacement réduit de jour
 - impossibilité de fabriquer quoi que ce soit
+
+# Nouvelles du front
+
+Le premier jour du village les joueurs reçoivent leur première notification du _crieur de rue_, qui les informe d'étranges nouvelles d'un village alentour à qui il serait arrivé des "choses" et qu'il vaudrait mieux se préparer au pire, et se préparer à subir un siège.
+
+Ainsi les joueurs pourrons leurs de leurs expéditions obtenir des informations sur l'avancée de la menace. Immédiatement un post est crée sur le channel principal du forum au nom du crieur de rue, indiquant qui à découvert quoi. De plus les joueurs reçoivent aussi une notification du crieur de rue avec les mêmes informations et un lien vers le forum.
+
+## Les villages alentours
+Les joueurs pourraient donc aller dans les villages alentours et savoir que "un village à X jours de marche a été attaqué/ravagé/rayé de la carte". Les joueurs peuvent trouver un intérêt autre à y aller, comme commercer.
