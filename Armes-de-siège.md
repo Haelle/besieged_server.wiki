@@ -4,7 +4,7 @@ Une arme possède les caractéristiques suivantes :
 - temps de rechargement
 - nombre de munition maximal (et actuelle)
 - coût d'armement (et paiement actuel)
-- coût de démantèlement
+- coût de démantèlement (et démantèlement actuel)
 
 De là on en déduit : 
 - son efficacité en fonction de ses points de vie
