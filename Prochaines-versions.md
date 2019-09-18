@@ -8,6 +8,7 @@
 - renommage de `siege weapon` en `catapult` pour le moment, ça sera ensuite hérité / imbriqué dans un _siege machines_
 - utilisation de [paper-trail](https://github.com/paper-trail-gem/paper_trail) pour garder en mémoire les actions des joueurs
   - garder en mémoire les actions qui ont provoqués ce changement !!!
+- utilisation des _Validate_, _Build_, _Persist_ de Trailblazer
 
 # Unity
 Prendre en compte les changements de routes du serveur.
