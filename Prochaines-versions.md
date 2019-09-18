@@ -1,4 +1,20 @@
+# Unity : v0.4, Server : v0.4
+À venir
+
+# Server
+- Refactor des routes : 
+  - utilisation de l'option _shallow_ pour réduire le _nesting_ des routes à venir
+  - + de 'REST' virer l'action _build_ pour utiliser _create_ de base
+- renommage de `siege weapon` en `catapult` pour le moment, ça sera ensuite hérité / imbriqué dans un _siege machines_
+- utilisation de [paper-trail](https://github.com/paper-trail-gem/paper_trail) pour garder en mémoire les actions des joueurs
+  - garder en mémoire les actions qui ont provoqués ce changement !!!
+
+# Unity
+Prendre en compte les changements de routes du serveur.
+
 # Unity : v0.3, Server : v0.3
+En cours
+
 ## Unity
 Ajout de la 3D dans la vue du camp : 
 - modèles 3D gratuits
