@@ -9,4 +9,3 @@ Possibilité de bâtir ensemble une ville pour la faire prospérer mais surtout 
 - [Idées en vrac](Idées-en-vrac)
 - [Armes de siège](Armes-de-siège)
 - [Gameplay assaults](gameplay-assaults)
-- [Prochaines versions](Prochaines-versions)
