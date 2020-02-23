@@ -85,6 +85,12 @@ Tout fait de base parti du "Defense System". Pour que quelque chose puisse attaq
 - `armored` : résiste au piercing
 - `anti-wall` : cible prioritairement le mur
 
+Stratégies (au sens du design pattern aussi):
+- `inside structures` : n'attaque que les `building` et `siege_machine` en position `inside`
+- `rampage` : 
+  - attaque sans distinction dehors tant qu'ils ne peuvent attaquer à l'intérieur
+  - attaque à hauteur de 60% les `building`, puis à hauteur de 50% de ce qu'il reste les `siege_machine`, puis le reste sur les joueurs (minimum de 20% des dégâts initiaux donc)
+
 # Positions
 `is_wall` : empêche l'ennemi de faire des dégâts à tout ce qui se trouve à l'intérieur des murs
 
