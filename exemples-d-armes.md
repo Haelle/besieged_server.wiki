@@ -1,4 +1,6 @@
 # Le Camp
+Tout fait de base parti du "Defense System". Pour que quelque chose puisse attaquer il doit ??
+
 ### Pour tout ce qui attaque (?)
 - il faut mettre des munitions (gratuit, à part le coût de construction des munitions)
 - ils faut x points pour armer la catapulte
