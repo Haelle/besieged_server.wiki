@@ -101,20 +101,18 @@ Stratégies (au sens du design pattern aussi):
 Interface des antagonists :
 
 attributs de conf:
-  max_health_points
-  damages
-  exposure_weight
-  wall?
+- max_health_points
+- damages
+- exposure_weight
+- wall?
   
 methode à passer outre:
-  can_attack?
-  current_damages
-  exposure_weight
+- can_attack?
+- current_damages
+- exposure_weight
 
 tentative de dev :
 ```ruby
-
-
 def can_attack?
   !wall? && current_damages > 0
 end
