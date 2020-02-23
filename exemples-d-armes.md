@@ -96,3 +96,132 @@ Stratégies (au sens du design pattern aussi):
 
 - `inside` : ne peut prendre des dégâts que à distance
 - `outside` : prend tous les dégâts tant que le mur est à plus de 25% de pv
+
+# Réflexions
+Interface des antagonists :
+
+attributs de conf:
+  max_health_points
+  damages
+  exposure_weight
+  wall?
+  
+methode à passer outre:
+  can_attack?
+  current_damages
+  exposure_weight
+
+tentative de dev :
+```ruby
+
+
+def can_attack?
+  !wall? && current_damages > 0
+end
+
+def current_damages(target)
+  multiplier = case(health_points/base.max_health_points)
+  when >= 0.9:
+    1
+  when >= 0.75:
+    0.75
+  when >= 0.5:
+    0.5
+  when >= 0.25:
+    0.25
+  else:
+    0
+  end
+  
+  base.damages * multiplier
+end
+
+def attack(target)
+  target.injure(current_damages)
+end
+
+def injure(damages)
+  health_points -= damages
+end
+
+def exposure_weight
+  base.exposure_weight
+end
+
+def available_targets
+  battle.available_targets # which is => targets.where(&:alive?)
+end
+
+def split_damages
+  # créer un tableau {real_weight, target}
+  # réparti les dégâts proportionnellement
+end
+
+def computed_weight(target)
+  battle.exposure_weight(target) # which is => target.exposure_weight +/- if wall holding etc...
+end
+
+############
+# Decorators tests
+
+# LongRangeDecorator
+def can_attack?
+  battle.first_round? && super
+end
+
+# ArmoredDecorator
+def injure(damages)
+  super(damages/2)
+end
+
+# PiercingDecorator - rôle pas très clair encore...
+def current_damages(target)
+  multiplier = target.armored? ? 1 : 2
+  super * mutiplier    
+end
+
+# AntiCavalryDecorator - prioritaire ou uniquement cavalry ?
+def available_targets
+  super.where(type: :cavalry)
+end
+
+# CavalyDecorator
+def compute_weight(target)
+  if battle.wall.holding
+    super
+  else
+    case target.type
+    when :building
+      super + 10
+    when :character
+      super + 5
+    else
+      super
+    end
+  end
+end
+
+# AntiWallDecorator
+def available_targets
+  super.where(type: :wall)
+end
+
+# RangeDecorator
+def computed_weight(target)
+  case target.type
+  when :building || :siege_machine
+    min(super * 2, 10)
+  else
+    super
+  end  
+end
+
+# ArrowDecorator
+def computed_weight(target)
+  if target.type == :character
+    min(5, super*2)
+  else
+    super
+  end
+end
+```
