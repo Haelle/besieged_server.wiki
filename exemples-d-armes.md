@@ -69,7 +69,7 @@ Tout fait de base parti du "Defense System". Pour que quelque chose puisse attaq
 - `cavalry` : peuvent faire des dégâts `inside` dès que le mur est à 50%
 
 ## 6. Bélier
-- `anti-wall` : cible prioritairement le mur
+- `anti-wall` : cible uniquement le mur
 
 # Attributs
 ## Camp
